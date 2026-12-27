@@ -1,10 +1,13 @@
-I’m pleased to share that I’ve earned two Microsoft Azure AI certifications:
+🚀 Another milestone unlocked in my AI journey!
 
-✅ Microsoft Azure AI Fundamentals (AI-901)
-✅ Microsoft Azure AI Apps and Agents Developer Associate (AI-103)
+I'm excited to share that I've earned the Google Cloud Certified Agentic AI Architect certification! ☁️🏆
 
-These certifications mark another step in deepening my knowledge across AI, Generative AI, AI agents, and intelligent application development on Azure.
+As AI evolves beyond traditional generative models toward autonomous, intelligent, and goal-driven systems, designing scalable, reliable, and responsible agentic AI architectures is becoming increasingly important.
 
-Continuing to explore and strengthen my capabilities in Generative AI and agentic systems, with a focus on building practical, scalable, and impactful AI solutions.
+This milestone strengthens my commitment to exploring and building AI systems that go beyond generating responses to reasoning, planning, orchestrating tools, and taking meaningful actions.
 
-#MicrosoftCertified #AzureAI #AI103 #AI901 #GenerativeAI #AgenticAI #AIEngineering
+Looking forward to applying these concepts to real-world challenges and continuing my journey in Generative AI, Agentic AI, and Cloud Architecture.
+
+The journey from understanding AI to architecting intelligent systems continues! 🚀
+
+#GoogleCloud #AgenticAI #AIArchitect #GenerativeAI #GoogleCloudCertified #ArtificialIntelligence
